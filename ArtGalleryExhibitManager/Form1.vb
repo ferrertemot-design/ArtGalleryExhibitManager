@@ -8,7 +8,6 @@
     Dim digitalArt As Integer
     Dim photography As Integer
     Dim crafts As Integer
-
     Private Sub btnAdd_Click(sender As Object, e As EventArgs) Handles btnAdd.Click
         If txtTitle.Text = "" Then
             MessageBox.Show("Please enter a valid title.")
